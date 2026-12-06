@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T10:03:46.680714+00:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T09:46:55.535849+00:00",
   "stats": {
     "total_sources": 105,
-    "total_fetched": 206,
+    "total_fetched": 201,
     "total_processed": 0,
     "total_displayed": 0,
     "top_score": 0,
